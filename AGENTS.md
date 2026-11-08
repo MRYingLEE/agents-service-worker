@@ -815,3 +815,17 @@ pnpm changeset pre exit         # next Version Packages PR rolls to stable
 Detailed flow + troubleshooting in [`docs/release-process.md`](docs/release-process.md).
 The trusted publisher config on npmjs.com must list `release.yml` for both
 public packages; without it the publish step 401s.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in this repo's GitHub Issues. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Use a single-context layout with root `CONTEXT.md` and `docs/adr/`. See `docs/agents/domain.md`.
