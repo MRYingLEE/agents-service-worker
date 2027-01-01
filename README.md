@@ -4,7 +4,7 @@
 
 # Open Managed Agents
 
-> **Development status: In progress — this project is not yet complete.** Features and APIs may change.
+> **Development status: In progress — this project (branch service-worker) is not yet complete.** Features and APIs may change.
 
 **Any model. Any harness. Any sandbox. Any cloud.**
 
