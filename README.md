@@ -4,6 +4,8 @@
 
 # Open Managed Agents
 
+> **Development status: In progress — this project is not yet complete.** Features and APIs may change.
+
 **Any model. Any harness. Any sandbox. Any cloud.**
 
 OpenMA handles sessions, execution and recovery, so you can build and run agents with any model, any harness, any sandbox, on any cloud. An open-source, self-hostable alternative to Claude Managed Agents and OpenAI Agents API.
