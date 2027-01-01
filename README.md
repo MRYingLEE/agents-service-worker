@@ -5,6 +5,16 @@
 # Open Managed Agents
 
 > **Development status: In progress — this project (branch service-worker) is not yet complete.** Features and APIs may change.
+>
+> Its distinctive capabilities and constraints are:
+
+> - **Run OMA in a browser tab:** a Service Worker serves the API and forwards `/v1/` requests to a JavaScript JupyterLite kernel; the console is served from the same origin (`CONTEXT.md`).
+> - **Reuse existing session logic:** browser-side shims are intended to let the existing Durable Object code run, with some Cloudflare behaviors—such as hibernation—not fully reproducible (`docs/adr/0009…`).
+> - **Keep state locally, use a user-held provider key:** provider calls go directly from the browser, without a server proxy. The ADR notes that the key is exposed to scripts on the OMA origin, so this is not intended for shared or production credentials (`docs/adr/0010…`).
+> - **Make tab lifetime explicit:** sessions progress only while the tab is open. The design specifies persisted state, interrupted replies with partial text retained, ended sessions that stay ended, and a read-only second tab (`docs/adr/0011…`).
+> - **Explore interruption behavior:** an interactive HTML prototype walks through normal, interrupted, resumed, and ended-session flows; it also leaves open questions about partial replies and multiple tabs (`prototypes/browser-session-lifecycle/…`).
+> 
+> The branch also adds agent/domain/issue-tracking guidance and marks the project as in progress. In short, it documents and prototypes a browser deployment mode; it does not yet deliver that mode in the product.
 
 **Any model. Any harness. Any sandbox. Any cloud.**
 
